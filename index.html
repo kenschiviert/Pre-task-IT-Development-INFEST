@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenya Yuriska — Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo-link" aria-label="Kenya Yuriska Home">K.</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link active" id="nav-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#services" class="nav-link" id="nav-works">Works</a>
+      </nav>
+      <a href="#contact" class="btn btn-white" id="nav-cta">Contact me</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <canvas class="dot-grid" id="dotGrid" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="floating-badge badge-collaborative" id="badge-collaborative" aria-label="Collaborative">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Collaborative</span>
+      </div>
+      <div class="floating-badge badge-creative" id="badge-creative" aria-label="Creative">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Creative</span>
+      </div>
+      <div class="floating-badge badge-innovative" id="badge-innovative" aria-label="Innovative">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Innovative</span>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-frame" aria-hidden="true">
+          <span class="frame-corner corner-tl"></span>
+          <span class="frame-corner corner-tr"></span>
+          <span class="frame-corner corner-bl"></span>
+          <span class="frame-corner corner-br"></span>
+        </div>
+
+        <h1 class="hero-title" id="hero-heading">
+          <span class="title-line title-serif">Kenya Yuriska</span>
+          <span class="title-line title-italic">Design Portfolio</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Transforming Ideas into Reality — Crafting beautiful and strategic<br />
+          design solutions that captivate, inspire, and deliver lasting impact.
+        </p>
+
+        <a href="#about" class="btn btn-primary" id="hero-cta">
+          <span class="btn-icon-circle" aria-hidden="true">
+            <i class="ph ph-arrow-right"></i>
+          </span>
+          Get Started
+        </a>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about-container">
+        <span class="section-label">About Kenya</span>
+        <p class="about-text" id="about-heading">
+          A driven and creative individual with a passion for graphic design, I'm constantly
+          seeking opportunities to blend technical knowledge with artistic expression.
+          While pursuing my studies in Instrument Engineering at Institut Teknologi Sepuluh
+          Nopember, I have honed a unique perspective that allows me to approach design
+          challenges with both a creative flair and a logical, problem-solving mindset.
+          I am deeply committed to personal growth and believe that a multidisciplinary
+          approach is key to developing innovative and impactful work.
+        </p>
+        <a href="#services" class="btn btn-primary" id="about-cta">
+          <span class="btn-icon-circle" aria-hidden="true">
+            <i class="ph ph-arrow-right"></i>
+          </span>
+          Explore My Works
+        </a>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="services-container">
+
+        <div class="services-header-row">
+          <h2 class="services-title" id="services-heading">
+            <span class="services-title-plain">Services that</span>
+            <span class="services-title-italic">are tailored</span>
+          </h2>
+          <a href="https://drive.google.com/file/d/1yMG4txvAwsAunLDXgdH-bIMqn8hvS9tI/view?usp=sharing" class="btn btn-primary services-view-btn" id="services-cta">
+            <span class="btn-icon-circle" aria-hidden="true">
+              <i class="ph ph-arrow-right"></i>
+            </span>
+            View Projects
+          </a>
+        </div>
+
+        <div class="services-grid" role="list">
+
+          <article class="service-card" id="service-card-01" role="listitem" aria-label="Service: Brand Strategy">
+            <div class="card-number" aria-hidden="true">01</div>
+            <h3 class="card-title">Brand Strategy</h3>
+            <div class="card-pills" role="list" aria-label="Brand Strategy services">
+              <span class="pill" role="listitem">Development</span>
+              <span class="pill" role="listitem">Brand Guidelines</span>
+              <span class="pill" role="listitem">Vector Illustrations</span>
+              <span class="pill" role="listitem">Rebranding Services</span>
+            </div>
+            <button class="card-icon-btn" id="card-01-more" aria-label="Learn more about Brand Strategy">
+              <i class="ph ph-plus"></i>
+            </button>
+          </article>
+
+          <article class="service-card" id="service-card-02" role="listitem" aria-label="Service: UI/UX Design">
+            <div class="card-number" aria-hidden="true">02</div>
+            <h3 class="card-title">UI/UX Design</h3>
+            <div class="card-pills" role="list" aria-label="UI/UX Design services">
+              <span class="pill" role="listitem">User Interface (UI)</span>
+              <span class="pill" role="listitem">Wireframing</span>
+              <span class="pill" role="listitem">Analysis</span>
+              <span class="pill" role="listitem">Mobile App UI Design</span>
+            </div>
+            <button class="card-icon-btn" id="card-02-more" aria-label="Learn more about UI/UX Design">
+              <i class="ph ph-plus"></i>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact" aria-label="Site Footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">K.</span>
+          <p class="footer-tagline">Designing tomorrow's experiences, today.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <div class="footer-nav-group">
+            <h4 class="footer-nav-heading">Navigation</h4>
+            <ul>
+              <li><a href="#hero" class="footer-link">Home</a></li>
+              <li><a href="#about" class="footer-link">About</a></li>
+              <li><a href="#services" class="footer-link">Works</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-group">
+            <h4 class="footer-nav-heading">Services</h4>
+            <ul>
+              <li><a href="#services" class="footer-link">Brand Strategy</a></li>
+              <li><a href="#services" class="footer-link">UI/UX Design</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-group">
+            <h4 class="footer-nav-heading">Contact</h4>
+            <ul>
+              <li><a href="mailto:[kenyaayuriska@gmail.com]" class="footer-link">E-Mail</a></li>
+              <li><a href="https://linkedin.com/in/kenyayuriska" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+              <li><a href="https://instagram.com/yurisowch" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Kenya Yuriska. All rights reserved.</p>
+        <p class="footer-made">Crafted with passion &amp; precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
